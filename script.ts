@@ -7,7 +7,7 @@ type User = {
   updatedAt: Date;
 };
 
-// Sans id, sans dates, password obligatoire
+// Sans id, sans dates — name, email et password obligatoires
 type CreateUser = Omit<User, "id" | "createdAt" | "updatedAt">;
 
 // id obligatoire, le reste optionnel
